@@ -1,0 +1,62 @@
+window:
+  width: 800
+  height: 600
+
+capture:
+  enabled: true
+  fps: 60
+  region: [0, 0, 640, 480]
+  circle_mask: false
+
+model:
+  path: models/yolov8n.pt
+  image_size: 640
+  confidence: 0.25
+  iou: 0.50
+  device: cpu
+  half: false
+  max_detections: 20
+
+targeting:
+  target_classes: []
+  priority_classes: []
+  body_y_offset: 0.0
+  disable_headshot: false
+  nearest_only: true
+
+mouse:
+  enabled: false
+  dpi: 800
+  sensitivity: 1.0
+  fov_width: 90
+  fov_height: 90
+  min_speed_multiplier: 0.1
+  max_speed_multiplier: 1.0
+  smoothing: 0.3
+  backend: win32
+
+gamepad:
+  enabled: false
+  # "virtual" = ViGEmBus (Windows), "uinput" = libevdev (Linux)
+  mode: virtual
+  # Physical gamepad button that triggers aim-assist while held
+  aim_button: RB
+  # Trigger threshold for LT/RT (0.0 - 1.0)
+  aim_trigger_threshold: 0.5
+  # Virtual right-stick sensitivity when moving towards target
+  sensitivity: 1.0
+  # Right-stick deadzone
+  deadzone: 0.1
+
+hotkeys:
+  toggle: F1
+  exit: F2
+  reload_config: F3
+
+debug:
+  show_window: true
+  show_fps: true
+  show_boxes: true
+  show_labels: true
+  show_conf: true
+  log_level: INFO

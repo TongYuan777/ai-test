@@ -1,0 +1,21 @@
+# Core
+PySide6>=6.6
+ultralytics>=8.0
+numpy>=1.24
+Pillow>=10.0
+pyyaml>=6.0
+mss>=9.0
+opencv-python>=4.8
+pynput>=1.7
+
+# ImGui UI
+imgui-bundle>=1.0
+glfw>=2.7
+PyOpenGL>=3.1
+PyOpenGL-accelerate>=3.1 ; sys_platform != 'darwin'
+
+# Optional platform-specific controller libraries
+inputs>=0.5          # physical gamepad input listener (cross-platform)
+vgamepad ; sys_platform == "win32"  # ViGEmBus virtual gamepad (Windows)
+# pyvjoy ; sys_platform == "win32"
+# pywin32 ; sys_platform == "win32"
